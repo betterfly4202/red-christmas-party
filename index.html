@@ -1,51 +1,68 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#173d30">
-<title>굿바이 2026 마무리 여행 | 음이네 · 도하네 · 도겸이네</title>
+<meta name="description" content="음이네, 도하네, 도겸이네 가족의 굿바이 2026 마무리 여행 안내">
+<title>굿바이 2026 마무리 여행! | 음이네 · 도하네 · 도겸이네</title>
 <style>
 :root{--red:#a72d35;--deep:#173d30;--green:#285642;--cream:#fffaf2;--gold:#cba65d;--ink:#282821;--muted:#746d62;--line:#e9dece}
-*{box-sizing:border-box}body{margin:0;background:#f4f0e9;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.7}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f0e9;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.7}
 .wrap{max-width:1040px;margin:0 auto;padding:26px 20px 48px}
 .hero{position:relative;min-height:360px;border-radius:22px;overflow:hidden;background:#123529 url('assets/family-trip-banner.svg') center/cover no-repeat;display:flex;align-items:center;justify-content:center;text-align:center;padding:35px 18px}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,22,17,.42),rgba(5,22,17,.13),rgba(5,22,17,.42))}
-.hero-copy{position:relative;z-index:1;color:#fff9e9;text-shadow:0 2px 15px rgba(0,0,0,.55);max-width:760px}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,22,17,.45),rgba(5,22,17,.18),rgba(5,22,17,.45))}
+.hero-copy{position:relative;z-index:1;color:#fff9e9;text-shadow:0 2px 15px rgba(0,0,0,.55);max-width:790px}
 .eyebrow{font-size:12px;font-weight:800;letter-spacing:3px;color:#f1d79c}
-.hero h1{font-family:Georgia,"Noto Serif KR",serif;font-size:clamp(30px,5vw,53px);line-height:1.25;margin:14px 0;font-weight:800;word-break:keep-all}
-.hero h1 span{display:block;font-size:.53em;color:#f4e4c1}
+.hero h1{font-family:Georgia,"Noto Serif KR",serif;font-size:clamp(30px,5vw,53px);line-height:1.28;margin:14px 0;font-weight:800;word-break:keep-all}
+.hero h1 span{display:block;font-size:.53em;color:#f4e4c1;margin-bottom:8px}
 .hero p{margin:0;font-size:15px;color:#fff5df}
 .date{display:inline-block;margin-top:20px;border:1px solid #e5cc8f;border-radius:30px;padding:6px 16px;color:#ffe9b9;font-size:13px;letter-spacing:1px}
-.intro{text-align:center;max-width:760px;margin:25px auto 18px;color:#5d574f;font-size:15px}.family-line{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:0 auto 25px}.family-line span{background:#fff;border:1px solid var(--line);border-radius:30px;padding:6px 13px;color:var(--deep);font-size:12px;font-weight:700}
-.section-title{font-size:20px;color:var(--deep);margin:29px 0 12px}
+.intro{text-align:center;max-width:770px;margin:24px auto 12px;color:#5d574f;font-size:15px}
+.families{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:0 auto 27px}
+.families span{background:#fff;border:1px solid var(--line);border-radius:30px;padding:6px 13px;color:var(--deep);font-size:12px;font-weight:800}
+.section-title{font-size:21px;color:var(--deep);margin:30px 0 12px}
 .place-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .place{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px 20px;display:flex;flex-direction:column;gap:7px}
 .place .label{font-size:11px;color:var(--red);font-weight:900;letter-spacing:1.4px}
-.place strong{font-size:17px;color:var(--deep)}.place p{font-size:13px;color:var(--muted);margin:0;flex:1}
+.place strong{font-size:17px;color:var(--deep)}
+.place p{font-size:13px;color:var(--muted);margin:0;flex:1}
 .place a{color:var(--red);font-weight:800;font-size:13px;text-decoration:none;margin-top:5px}
 .meet{background:#fff4e9;border:1px solid #efdfc9;border-radius:14px;padding:16px 19px;margin-top:13px;font-size:14px}
 .meet strong{color:var(--red)}
 .flow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.flow-item{background:white;border:1px solid var(--line);border-radius:14px;padding:15px 17px;display:grid;grid-template-columns:104px 1fr;gap:12px;align-items:start}
+.flow-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 17px;display:grid;grid-template-columns:105px 1fr;gap:12px;align-items:start}
 .flow-time{font-weight:900;font-size:14px;color:var(--red);white-space:nowrap}
-.flow-item h3{margin:0 0 4px;font-size:16px;color:var(--deep)}.flow-item p{margin:0;font-size:13px;color:#696258}
-.night{margin-top:29px;background:var(--deep);color:#fff;border-radius:19px;padding:23px}
-.night h2{margin:0 0 6px;color:#f1d69f;font-size:21px}.night .lead{margin:0;color:#e4e9e2;font-size:14px}
-.activity-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:16px}
-.activity{background:#fffaf2;color:var(--ink);border-radius:14px;padding:17px}
-.type{display:inline-block;background:#f6e7dc;color:var(--red);border-radius:20px;padding:3px 9px;font-size:11px;font-weight:900}
-.activity h3{color:var(--deep);font-size:17px;margin:9px 0 5px}.activity p{color:#625c53;font-size:13px;margin:0 0 7px}
-.activity ul{padding-left:17px;margin:6px 0 0;color:#625c53;font-size:12px}
+.flow-item h3{margin:0 0 4px;font-size:16px;color:var(--deep)}
+.flow-item p{margin:0;font-size:13px;color:#696258}
+.facility{margin-top:26px;background:#edf3ed;border:1px solid #dce8dc;border-radius:18px;padding:22px}
+.facility h2{margin:0 0 6px;font-size:21px;color:var(--deep)}
+.facility .lead{margin:0;color:#536357;font-size:14px}
+.facility-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:15px}
+.facility-card{background:#fff;border-radius:13px;padding:16px 18px}
+.facility-card .symbol{font-size:27px}
+.facility-card h3{margin:5px 0 3px;color:var(--deep);font-size:17px}
+.facility-card p{margin:0;font-size:13px;color:#665f55}
+.extra{margin-top:28px;background:var(--deep);color:#fff;border-radius:19px;padding:23px}
+.extra h2{margin:0 0 6px;color:#f1d69f;font-size:21px}
+.extra .lead{margin:0;color:#e4e9e2;font-size:14px}
+.activity-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.activity{background:#fffaf2;color:var(--ink);border-radius:14px;padding:16px}
+.activity .emoji{font-size:29px}
+.activity h3{color:var(--deep);font-size:16px;margin:6px 0}
+.activity p{color:#625c53;font-size:13px;margin:0 0 7px}
+.activity .prep{border-top:1px solid var(--line);margin-top:9px;padding-top:8px;font-size:12px;color:#746d62}
 .safety{font-size:12px;color:#e3e9e2;margin:13px 2px 0}
 .rolling{margin-top:14px;padding:14px 16px;border:1px dashed #d7bc82;border-radius:12px;background:#ffffff0d;font-size:14px}
 .rolling strong{color:#f1d69f}
-.check{margin-top:24px;background:white;border:1px solid var(--line);border-radius:15px;padding:17px 19px}
+.check{margin-top:24px;background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px 19px}
 .check h2{font-size:18px;color:var(--deep);margin:0 0 10px}
 .check-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 12px;color:#5d574f;font-size:13px}
 .check-grid span:before{content:"□ ";color:var(--red);font-weight:900}
 footer{text-align:center;color:#898177;font-size:12px;margin-top:26px}
-@media(max-width:680px){.wrap{padding:12px 13px 34px}.hero{min-height:300px;border-radius:17px}.place-grid,.flow,.activity-grid{grid-template-columns:1fr}.flow-item{grid-template-columns:88px 1fr;padding:14px}.night{padding:19px 15px}.check-grid{grid-template-columns:1fr 1fr}.intro{font-size:14px}}
-@media print{body{background:#fff}.wrap{padding:0}.hero,.night{print-color-adjust:exact;-webkit-print-color-adjust:exact}.place,.flow-item,.activity,.check{break-inside:avoid}}
+@media(max-width:720px){.wrap{padding:12px 13px 34px}.hero{min-height:305px;border-radius:17px}.place-grid,.flow,.facility-grid{grid-template-columns:1fr}.activity-grid{grid-template-columns:1fr}.flow-item{grid-template-columns:88px 1fr;padding:14px}.extra{padding:19px 15px}.check-grid{grid-template-columns:1fr 1fr}.intro{font-size:14px}}
+@media print{body{background:#fff}.wrap{padding:0}.hero,.extra,.facility{print-color-adjust:exact;-webkit-print-color-adjust:exact}.place,.flow-item,.activity,.facility-card,.check{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -54,46 +71,90 @@ footer{text-align:center;color:#898177;font-size:12px;margin-top:26px}
  <div class="hero-copy">
   <div class="eyebrow">FAMILY YEAR-END GETAWAY · 2026</div>
   <h1><span>음이네, 도하네, 도겸이네 가족의</span>굿바이 2026<br>마무리 여행!</h1>
-  <p>우리 셋 가족, 같이 먹고 놀고 웃으면서 한 해 마무리하자!</p>
+  <p>다 같이 먹고, 놀고, 웃으면서 한 해 마무리하자 ❤️</p>
   <div class="date">2026. 12. 30 — 12. 31</div>
  </div>
 </header>
-<p class="intro">이번엔 세 가족이 다 같이 모여서 신나게 놀고 맛있는 것도 먹는 연말 여행!<br>아이들은 실컷 놀고, 어른들은 맛있는 음식과 수다로 충전하는 걸로 😄</p>
-<div class="family-line"><span>음이네 · 도하네 · 도겸이네</span><span>꼬마 친구들: 20개월 3명 · 36개월 1명 · 6살 1명</span></div>
 
-<h2 class="section-title">어디서 만날까?</h2>
+<p class="intro">이번 여행은 세 가족이 다 같이 모여 보내는 연말 휴가!<br>아이들은 신나게 놀고, 어른들은 맛있는 거 먹으면서 수다도 실컷 떨자 😄</p>
+<div class="families">
+ <span>음이네 · 도하네 · 도겸이네</span>
+ <span>아이들 5명 · 20개월 3명 / 36개월 1명 / 6살 1명</span>
+</div>
+
+<h2 class="section-title">어디서 만나고, 어디로 갈까?</h2>
 <div class="place-grid">
- <article class="place"><div class="label">OUR STAY</div><strong>우리의 숙소</strong><p>이번 여행의 아지트! 숙소 정보와 예약 내용은 아래 링크에서 확인해 줘.</p><a href="https://m.booking.naver.com/booking/3/bizes/702553/items/4434344?area=bmp&amp;endDate=2026-12-31&amp;lang=ko&amp;service-target=map-pc&amp;startDate=2026-12-30&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">네이버 숙소 예약 페이지 보기 ↗</a></article>
- <article class="place"><div class="label">MEET UP</div><strong>장보기 마트</strong><p>아침 먹고 각자 출발해서 여기서 만나자. 다 같이 장 보고 숙소로 출발!</p><a href="https://map.naver.com/p/search/%EB%A7%88%ED%8A%B8/place/1616029324?c=15.00,0,0,3,dh&amp;placePath=%2Fhome%3Fbk_query%3D%EB%A7%88%ED%8A%B8%26entry%3Dbmp%26from%3Dmap%26fromPanelNum%3D2%26timestamp%3D202612220304%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EB%A7%88%ED%8A%B8" target="_blank" rel="noopener">네이버 지도에서 마트 보기 ↗</a></article>
+ <article class="place">
+  <div class="label">OUR STAY</div>
+  <strong>우리의 키즈펜션 🏡</strong>
+  <p>이번 여행의 아지트! 숙소 예약 정보와 위치는 아래 네이버 예약에서 확인해 줘.</p>
+  <a href="https://m.booking.naver.com/booking/3/bizes/702553/items/4434344?area=bmp&amp;endDate=2026-12-31&amp;lang=ko&amp;service-target=map-pc&amp;startDate=2026-12-30&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">숙소 예약 페이지 보기 ↗</a>
+ </article>
+ <article class="place">
+  <div class="label">MEET UP</div>
+  <strong>장보기 마트 🛒</strong>
+  <p>아침 먹고 각자 출발해서 여기서 만나자. 다 같이 장 보고 숙소로 출발!</p>
+  <a href="https://map.naver.com/p/search/%EB%A7%88%ED%8A%B8/place/1616029324?c=15.00,0,0,3,dh&amp;placePath=%2Fhome%3Fbk_query%3D%EB%A7%88%ED%8A%B8%26entry%3Dbmp%26from%3Dmap%26fromPanelNum%3D2%26timestamp%3D202612220304%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EB%A7%88%ED%8A%B8" target="_blank" rel="noopener">마트 위치 지도 보기 ↗</a>
+ </article>
 </div>
-<div class="meet"><strong>우리 낮 12시까지 마트에서 만나자!</strong><br>아침 식사 후 여유 있게 출발해서 마트에 모이기. 장 다 보면 다 같이 숙소로 이동하면 돼.</div>
+<div class="meet"><strong>낮 12시까지 마트에서 만나자!</strong><br>아침 식사 후 여유 있게 출발해서 마트에 모이기. 장 다 보면 다 같이 숙소로 이동하면 돼.</div>
 
-<h2 class="section-title">우리 여행은 이렇게!</h2>
+<h2 class="section-title">우리 여행은 대략 이렇게!</h2>
 <div class="flow">
- <article class="flow-item"><div class="flow-time">12:00까지</div><div><h3>마트에서 만나 장보기 🛒</h3><p>저녁 바베큐랑 간식, 필요한 것들 같이 장 보자!</p></div></article>
- <article class="flow-item"><div class="flow-time">숙소 도착!</div><div><h3>입구에서 가족 사진 찰칵 📸</h3><p>도착 인증샷 먼저 찍고 짐 풀기. 수영장에 물 받는 동안 잠깐 정리하자.</p></div></article>
- <article class="flow-item"><div class="flow-time">15:00–17:00</div><div><h3>아이들 수영장 타임 🏊</h3><p>물놀이 신나게 하고, 중간에 간식 먹으면서 쉬엄쉬엄 놀자.</p></div></article>
- <article class="flow-item"><div class="flow-time">17:00–18:00</div><div><h3>산타의 보물찾기 🎁</h3><p>저녁 먹기 전에 가볍게 보물찾기 한 판! 각자 이름 적힌 보물주머니 찾기.</p></div></article>
- <article class="flow-item"><div class="flow-time">18:00부터</div><div><h3>맛있는 바베큐 타임 🍖</h3><p>다 같이 준비하고 맛있게 먹자. 어른들도 이제 제대로 쉬는 시간!</p></div></article>
- <article class="flow-item"><div class="flow-time">20:00부터</div><div><h3>롤링페이퍼 & 밤 놀이 💌</h3><p>이모·삼촌이 아이들에게 마음을 전하고, 아이들은 신나는 놀이 타임!</p></div></article>
+ <article class="flow-item"><div class="flow-time">12:00까지</div><div><h3>마트 집합 & 장보기 🛒</h3><p>저녁 바베큐랑 간식, 필요한 것들 같이 장 보자!</p></div></article>
+ <article class="flow-item"><div class="flow-time">숙소 도착</div><div><h3>입구에서 사진 찰칵 📸</h3><p>도착 인증샷 먼저 찍고 짐 풀기. 물 받는 동안 숙소도 구경하자.</p></div></article>
+ <article class="flow-item"><div class="flow-time">오후</div><div><h3>물놀이 & 실내 키즈 놀이시설 🏊</h3><p>키즈펜션 시설을 마음껏 즐기는 시간! 놀다가 배고프면 간식 먹고 쉬엄쉬엄 놀자.</p></div></article>
+ <article class="flow-item"><div class="flow-time">저녁 전</div><div><h3>산타의 보물찾기 🎁</h3><p>저녁 먹기 전에 아이들 보물찾기 한 판! 각자 이름이 적힌 보물주머니를 찾아보자.</p></div></article>
+ <article class="flow-item"><div class="flow-time">저녁</div><div><h3>다 같이 바베큐 타임 🍖</h3><p>맛있는 거 잔뜩 먹자. 어른들도 이제 여유롭게 이야기 나누는 시간!</p></div></article>
+ <article class="flow-item"><div class="flow-time">밤</div><div><h3>롤링페이퍼 & 자유시간 💌</h3><p>이모·삼촌들이 아이들에게 한마디씩 전해주고, 이후에는 편하게 쉬거나 놀기.</p></div></article>
 </div>
 
-<section class="night">
- <h2>20시 이후엔 뭐 하고 놀까? 🌙</h2>
- <p class="lead">아직 어린 친구들이 많으니까 20개월 아이들도 바로 참여할 수 있는 쉬운 놀이로 골랐어. 설명은 짧게, 준비물은 크게, 놀이는 자유롭게!</p>
- <div class="activity-grid">
-  <article class="activity"><span class="type">찾고 가져오기 · 움직이는 놀이</span><h3>① 인형 친구들 집 찾아주기 🧸</h3><p>큰 봉제인형 몇 개를 거실 여기저기에 살짝 숨겨두고, 아이들이 찾아서 바구니 안 ‘인형 집’으로 데려다주는 놀이야.</p><ul><li>준비물: 아이들 손보다 훨씬 큰 봉제인형 4~5개, 큰 바구니나 담요</li><li>20개월 친구들은 눈에 잘 보이는 인형을 찾아서 바구니에 쏙 넣으면 끝!</li><li>36개월 친구는 인형 찾기, 6살 친구는 인형이 어디 있는지 힌트 주는 역할도 할 수 있어.</li><li>한 번에 다 찾으면 다시 숨겨서 몇 번이고 반복 가능!</li></ul></article>
-  <article class="activity"><span class="type">그리고 낙서하기 · 차분한 놀이</span><h3>② 우리끼리 초대형 그림 그리기 🎨</h3><p>바닥에 커다란 종이를 쫙 펼쳐두고, 아이들이 마음 가는 대로 그리는 ‘우리 여행 그림’ 만들기!</p><ul><li>준비물: 전지나 롤 종이, 굵고 큰 유아용 크레용</li><li>20개월 친구들은 자유롭게 끼적끼적, 36개월 친구는 동그라미와 선 그리기</li><li>6살 친구는 큰 트리나 숙소 그림을 그려서 작품을 이끌어도 좋아.</li><li>마지막에 작품 들고 다 같이 사진 찍으면 여행 기념품 완성!</li></ul></article>
+<section class="facility">
+ <h2>키즈펜션 시설부터 신나게 즐기기!</h2>
+ <p class="lead">이번엔 키즈펜션이니까 기본 시설만으로도 놀거리가 충분하지. 수영장 물놀이도 하고, 실내 키즈 놀이시설도 마음껏 즐기자. 아이들 컨디션에 맞춰 쉬어가면서 놀면 돼.</p>
+ <div class="facility-grid">
+  <article class="facility-card"><div class="symbol">🏊‍♀️</div><h3>수영장 물놀이</h3><p>물 받아두고 짐 정리한 다음, 아이들 수영복 갈아입고 물놀이 시작! 중간중간 따뜻하게 쉬고 수분 보충하기.</p></article>
+  <article class="facility-card"><div class="symbol">🧸</div><h3>실내 키즈 놀이시설</h3><p>숙소에 있는 놀이시설도 아이들 마음껏 이용하기. 어른들은 가까이에서 지켜봐 주고, 아이들은 각자 재미있는 걸 찾아 놀기!</p></article>
  </div>
- <p class="safety">안전하게 놀기: 작은 장난감·구슬·단추·미니 스티커·풍선 조각은 사용하지 않기. 인형은 눈이나 장식이 떨어지지 않는 큰 봉제인형으로 준비하고, 크레용은 큰 유아용 제품을 보호자가 옆에서 봐주기. 인형은 바닥처럼 낮고 잘 보이는 곳에만 숨기자.</p>
- <div class="rolling"><strong>그리고 20시엔 롤링페이퍼 💌</strong><br>이모·삼촌들이 아이들에게 한마디씩 남겨주기. 아직 글을 못 읽는 친구들은 어른이 직접 읽어주면 돼. 나중에 커서 보면 더 뭉클할 것 같아!</div>
 </section>
 
-<section class="check"><h2>빠뜨리는 거 없게 준비물 체크 ✔</h2><div class="check-grid">
- <span>수영복·수영 기저귀</span><span>수건·여벌 옷</span><span>아이들 잠옷·세면도구</span>
- <span>바베큐 재료·간식</span><span>아이별 보물주머니</span><span>롤링페이퍼·펜</span>
- <span>큰 봉제인형</span><span>전지·롤 종이</span><span>굵은 유아용 크레용</span>
-</div></section>
+<section class="extra">
+ <h2>아이들이 잠깐 지루해하면? 추가 놀이 3가지 ✨</h2>
+ <p class="lead">기본 시설만으로도 충분히 놀겠지만, 혹시 아이들이 심심해할 때 꺼내줄 소소한 놀이도 준비해 가자. 복잡한 규칙 없이 바로 시작할 수 있는 것들로 골랐어.</p>
+ <div class="activity-grid">
+  <article class="activity">
+   <div class="emoji">🫧</div>
+   <h3>비눗방울 파티</h3>
+   <p>버블 머신 켜두면 끝! 아이들은 날아다니는 비눗방울을 따라가서 손으로 톡톡 터뜨리면 돼.</p>
+   <div class="prep"><strong>챙길 것</strong><br>자동 버블 머신, 비눗방울 용액</div>
+  </article>
+  <article class="activity">
+   <div class="emoji">🎨</div>
+   <h3>초대형 그림 그리기</h3>
+   <p>바닥에 큰 종이를 쫙 펼쳐두고 다 같이 낙서하고 그림 그리기! 다섯 명이 함께 만드는 여행 기념 작품이야.</p>
+   <div class="prep"><strong>챙길 것</strong><br>전지 또는 롤 종이, 굵은 유아용 크레용</div>
+  </article>
+  <article class="activity">
+   <div class="emoji">📦</div>
+   <h3>박스 터널 통과하기</h3>
+   <p>양쪽이 뚫린 커다란 박스를 바닥에 놓아두면 터널 완성! 기어 들어갔다가 반대편으로 나오는 놀이야.</p>
+   <div class="prep"><strong>챙길 것</strong><br>큰 박스 1~2개, 고정용 테이프</div>
+  </article>
+ </div>
+ <p class="safety">아이들이 아직 어리니까 안전하게만 준비하자. 비눗방울은 수영장 주변을 피해 마른 바닥에서 하고, 바닥에 용액이 묻으면 바로 닦기. 크레용은 굵은 유아용 제품으로, 박스는 양쪽이 완전히 열려 있고 모서리나 스테이플러 심이 없는 튼튼한 것으로 준비하기. 놀이 중에는 보호자가 가까이에서 지켜봐 주기.</p>
+</section>
+
+<div class="rolling"><strong>그리고 우리 여행의 작은 이벤트 💌</strong><br>저녁 먹고 난 뒤, 이모·삼촌들이 아이들에게 롤링페이퍼 한마디씩 전해주기. 아직 글을 읽기 어려운 친구들은 직접 읽어주면 돼. 나중에 커서 보면 더 특별한 추억이 될 거야!</div>
+
+<section class="check">
+ <h2>출발 전에 이것만 챙기자 ✔</h2>
+ <div class="check-grid">
+  <span>수영복·수영 기저귀</span><span>수건·여벌 옷</span><span>아이들 잠옷·세면도구</span>
+  <span>바베큐 재료·간식</span><span>아이별 보물주머니</span><span>롤링페이퍼·펜</span>
+  <span>자동 버블 머신·용액</span><span>전지·굵은 크레용</span><span>큰 박스·고정 테이프</span>
+ </div>
+</section>
 <footer>음이네 · 도하네 · 도겸이네 가족의 굿바이 2026 마무리 여행<br>우리 셋 가족, 연말에 신나게 놀고 좋은 추억 만들자! ❤️</footer>
 </main>
-</body></html>
+</body>
+</html>
