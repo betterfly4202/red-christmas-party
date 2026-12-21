@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 560" role="img" aria-label="따뜻한 겨울밤 크리스마스 가족 여행 배너">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d2b22"/><stop offset=".55" stop-color="#174333"/><stop offset="1" stop-color="#081d18"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4d99a"/><stop offset="1" stop-color="#b77d38"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c83a40"/><stop offset="1" stop-color="#781e2a"/></linearGradient>
+  <radialGradient id="lamp"><stop stop-color="#fff4bd"/><stop offset="1" stop-color="#e1a64d" stop-opacity="0"/></radialGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1600" height="560" fill="url(#bg)"/>
+<circle cx="1290" cy="135" r="150" fill="#e9b85e" opacity=".12" filter="url(#soft)"/>
+<g fill="#f5e6bd" opacity=".9">
+  <circle cx="120" cy="83" r="3"/><circle cx="238" cy="168" r="2"/><circle cx="377" cy="62" r="3"/><circle cx="520" cy="124" r="2"/>
+  <circle cx="1110" cy="76" r="3"/><circle cx="1240" cy="210" r="2"/><circle cx="1420" cy="72" r="3"/><circle cx="1520" cy="185" r="2"/>
+  <path d="M730 42v28m-14-14h28m-24-10 20 20m0-20-20 20" stroke="#f5e6bd" stroke-width="2" fill="none"/>
+  <path d="M980 160v24m-12-12h24m-20-8 16 16m0-16-16 16" stroke="#f5e6bd" stroke-width="2" fill="none"/>
+</g>
+<path d="M0 100 Q260 30 520 90 T1040 83 T1600 62" stroke="#d8bd7d" stroke-width="2" fill="none" opacity=".6"/>
+<g>
+  <path d="M70 98 Q330 180 560 112" stroke="#d7bd83" stroke-width="3" fill="none"/>
+  <g fill="#f7db91" stroke="#b8813e" stroke-width="2">
+    <circle cx="115" cy="115" r="11"/><circle cx="200" cy="139" r="10"/><circle cx="290" cy="151" r="11"/><circle cx="382" cy="151" r="10"/><circle cx="472" cy="137" r="11"/><circle cx="545" cy="116" r="10"/>
+  </g>
+  <g fill="url(#lamp)" opacity=".7"><circle cx="115" cy="115" r="42"/><circle cx="290" cy="151" r="40"/><circle cx="472" cy="137" r="42"/></g>
+</g>
+<!-- left evergreen -->
+<g transform="translate(18 135)">
+  <path d="M155 0 43 150h63L4 251h91L0 370h310L216 251h91L200 150h65Z" fill="#0a211b"/>
+  <path d="M155 12 78 145h42L31 248h60L23 352h255l-69-104h60l-88-103h43Z" fill="#1f5a43"/>
+  <path d="M155 42v300" stroke="#a06a3d" stroke-width="16"/>
+  <g fill="#c83a40"><circle cx="117" cy="167" r="10"/><circle cx="205" cy="230" r="9"/><circle cx="95" cy="285" r="9"/><circle cx="181" cy="320" r="8"/></g>
+  <g fill="#e7c477"><circle cx="154" cy="125" r="7"/><circle cx="132" cy="246" r="7"/><circle cx="225" cy="291" r="6"/></g>
+</g>
+<!-- cabin -->
+<g transform="translate(1190 190)">
+  <path d="M0 115 135 12 277 115v172H0Z" fill="#382a22" stroke="#b68b52" stroke-width="8"/>
+  <path d="M-20 125 135 0l162 125" fill="none" stroke="#f2e7cf" stroke-width="18" stroke-linecap="round"/>
+  <path d="M22 130 135 41l118 89" fill="#6f3030"/>
+  <rect x="40" y="151" width="68" height="90" rx="5" fill="#e9b65e"/>
+  <rect x="169" y="151" width="68" height="90" rx="5" fill="#e9b65e"/>
+  <g fill="#fff1bc" opacity=".85"><path d="M74 151v90M40 196h68M203 151v90M169 196h68" stroke="#75472b" stroke-width="6"/></g>
+  <rect x="117" y="190" width="42" height="97" rx="5" fill="#5d3026"/>
+  <circle cx="150" cy="236" r="4" fill="#edc77b"/>
+</g>
+<!-- right pine trees -->
+<g transform="translate(1430 80) scale(.82)">
+  <path d="M125 0 34 130h54L10 230h63L0 330h250l-74-100h64l-77-100h54Z" fill="#0a211b"/>
+  <path d="M125 15 58 130h37L30 228h49l-52 90h196l-59-90h51l-65-98h36Z" fill="#286247"/>
+  <path d="M125 33v280" stroke="#95623a" stroke-width="13"/>
+  <circle cx="80" cy="169" r="9" fill="#c83a40"/><circle cx="171" cy="222" r="9" fill="#d7b56c"/><circle cx="105" cy="270" r="8" fill="#c83a40"/>
+</g>
+<!-- snowy rolling foreground -->
+<path d="M0 480 Q210 420 430 482 T850 475 T1230 474 T1600 448v112H0Z" fill="#e8e5d8"/>
+<path d="M0 505 Q230 466 440 505 T875 501 T1300 498 T1600 480v80H0Z" fill="#fbf8ef"/>
+<!-- presents -->
+<g transform="translate(420 408)">
+  <rect x="0" y="42" width="130" height="82" rx="7" fill="url(#red)"/><rect x="-7" y="30" width="144" height="22" rx="5" fill="#d34d4c"/>
+  <path d="M58 30v94M0 82h130" stroke="#edcf88" stroke-width="12"/>
+  <path d="M65 31c-44-49-69 0-9 4 58-4 35-53 9-4Z" fill="none" stroke="#edcf88" stroke-width="9"/>
+</g>
+<g transform="translate(1060 435) scale(.8)">
+  <rect x="0" y="35" width="145" height="80" rx="7" fill="#214f3b"/><rect x="-7" y="22" width="159" height="22" rx="5" fill="#2b694a"/>
+  <path d="M69 22v93M0 75h145" stroke="#d7b66d" stroke-width="12"/>
+  <path d="M73 23c-44-49-69 0-9 4 58-4 35-53 9-4Z" fill="none" stroke="#d7b66d" stroke-width="9"/>
+</g>
+<g fill="#fff" opacity=".8"><circle cx="690" cy="497" r="3"/><circle cx="752" cy="529" r="4"/><circle cx="944" cy="501" r="3"/><circle cx="1330" cy="530" r="4"/><circle cx="280" cy="510" r="3"/></g>
+</svg>
